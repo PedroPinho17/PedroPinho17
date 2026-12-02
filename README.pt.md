@@ -19,6 +19,7 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
 
 ## Em que estou a trabalhar
 
+- **Convocados**: app em tempo real para organizar os jogos do teu grupo (web + Android)
 - Plataformas de **controlo de acessos** (QR / códigos de barras em tempo real)
 - Módulo **cashless** para eventos e festivais
 - Apps **Android** (Jetpack Compose) e mobile (Expo / React Native)
@@ -104,6 +105,7 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
 </p>
 
 **Mobile**
@@ -112,6 +114,7 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
 **Bases de dados e ORMs**
@@ -134,6 +137,7 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq" />
 </p>
 
 **Ferramentas**
@@ -142,9 +146,33 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turborepo" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
 </p>
 
 ## Projetos em destaque
+
+### ⚽ [Convocados](https://github.com/PedroPinho17/convocados)
+
+Organiza os jogos semanais do teu grupo: futebol, futsal, padel, ténis, basquetebol e voleibol. Crias o jogo, partilhas um link e todos confirmam. A app trata das vagas, da lista de espera, das equipas equilibradas (Elo) e de quem já pagou, **em tempo real em todos os ecrãs**.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PedroPinho17/convocados/main/docs/media/demo.gif" alt="O organizador num computador e um jogador num telemóvel: o jogador ocupa a última vaga de padel e a lista, as equipas e os pagamentos do organizador atualizam-se em tempo real" width="800">
+</p>
+
+- Sem overbooking em concorrência: um teste dispara 20 confirmações em paralelo contra o Postgres e as vagas nunca são excedidas
+- IA: colas a mensagem do WhatsApp e o formulário do jogo preenche-se sozinho; um assistente com tool calling responde a "quem ainda não pagou?"
+- Next.js + NestJS + Socket.IO + Expo + PostgreSQL + Groq, monorepo TypeScript com CI (testes unitários, end-to-end e Playwright)
+
+**[Experimenta a app web](https://convocados-web.onrender.com)** · **[Descarregar para Android](https://github.com/PedroPinho17/convocados/releases/latest/download/convocados.apk)**
+
+### Mais projetos
+
 
 - [**multistore-ai-assistant**](https://github.com/PedroPinho17/multistore-ai-assistant) — assistente de IA para um grupo de restauração multimarca: perguntas em PT/EN/ES/FR → SQL seguro em PostgreSQL com row-level security (40/40 no benchmark de text-to-SQL), RAG com pgvector, classificador de intenção XLM-R fine-tuned (97,8 %), previsão de vendas com ML, FastAPI + Vue + Docker, 810 testes
 - [**Radar**](https://github.com/PedroPinho17/Radar) — assistente de procura de emprego com IA: junta ofertas de sites de emprego portugueses, pontua cada uma de 0 a 100 face ao teu perfil e envia as melhores por email, Next.js + NestJS + Gemini/Groq
