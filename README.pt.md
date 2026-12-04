@@ -5,17 +5,27 @@
 [![Profile views](https://komarev.com/ghpvc/?username=PedroPinho17&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/PedroPinho17)
 [![GitHub followers](https://img.shields.io/github/followers/PedroPinho17?label=Follow&style=social)](https://github.com/PedroPinho17)
 
-**Full Stack & Android Developer** em Portugal 🇵🇹  
+**Engenheiro de Software** (Full Stack & Android) em Portugal 🇵🇹  
 
 Licenciado em Engenharia Informática (ESTG / Politécnico do Porto).  
 Na **Heliotextil**, evoluo plataformas de **controlo de acessos** e **cashless** para eventos de grande dimensão — com contacto direto com clientes e apoio no terreno.
 
+Desenho e construo sistemas completos de ponta a ponta: requisitos, modelação de dados, arquitetura, testes automáticos e CI/CD.  
 No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS, portais, apps Android, apps com IA e machine learning).
 
 ## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedropinho19/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedropinho364@gmail.com)
+
+## Como desenvolvo software
+
+- **Requisitos primeiro**: atores, casos de uso e diagramas de atividades antes de escrever código
+- **Modelação de dados**: esquemas relacionais normalizados (3FN), com desnormalização apenas quando justificada
+- **Arquitetura**: monólitos modulares em monorepos TypeScript (Turborepo + pnpm), com fronteiras claras entre módulos
+- **Qualidade**: testes unitários, de integração, end-to-end e Playwright, com metas de cobertura garantidas no CI
+- **Entrega**: Docker, GitHub Actions e deploy self-hosted (Coolify num VPS) ou Render
+- **Segurança**: controlo de acessos por perfil, row-level security, validação de dados e segredos fora do código
 
 ## Em que estou a trabalhar
 
@@ -62,7 +72,8 @@ No GitHub estão reunidos os trabalhos da licenciatura e projetos pessoais (SaaS
 
 ## Formação
 
-- **Licenciatura em Engenharia Informática** — ESTG | Politécnico do Porto (Felgueiras) · 2022–2025 · 15 valores
+- **Licenciatura em Engenharia Informática** — ESTG | Politécnico do Porto (Felgueiras) · 2022–2025 · 15 valores  
+  Engenharia de Software (requisitos, UML, testes), Bases de Dados (modelação e normalização), Sistemas Distribuídos, Inteligência Artificial, Redes, Sistemas Operativos
 - **Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI)** — Agrupamento de Escolas Dr. Serafim Leite · 2019–2022 · 19 valores
 
 ## Linguagens e ferramentas
@@ -172,7 +183,6 @@ Organiza os jogos semanais do teu grupo: futebol, futsal, padel, ténis, basquet
 **[Experimenta a app web](https://convocados-web.onrender.com)** · **[Descarregar para Android](https://github.com/PedroPinho17/convocados/releases/latest/download/convocados.apk)**
 
 ### Mais projetos
-
 
 - [**multistore-ai-assistant**](https://github.com/PedroPinho17/multistore-ai-assistant) — assistente de IA para um grupo de restauração multimarca: perguntas em PT/EN/ES/FR → SQL seguro em PostgreSQL com row-level security (40/40 no benchmark de text-to-SQL), RAG com pgvector, classificador de intenção XLM-R fine-tuned (97,8 %), previsão de vendas com ML, FastAPI + Vue + Docker, 810 testes
 - [**Radar**](https://github.com/PedroPinho17/Radar) — assistente de procura de emprego com IA: junta ofertas de sites de emprego portugueses, pontua cada uma de 0 a 100 face ao teu perfil e envia as melhores por email, Next.js + NestJS + Gemini/Groq
