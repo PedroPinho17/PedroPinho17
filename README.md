@@ -5,17 +5,27 @@
 [![Profile views](https://komarev.com/ghpvc/?username=PedroPinho17&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/PedroPinho17)
 [![GitHub followers](https://img.shields.io/github/followers/PedroPinho17?label=Follow&style=social)](https://github.com/PedroPinho17)
 
-**Full Stack & Android Developer** in Portugal 🇵🇹  
+**Software Engineer** (Full Stack & Android) in Portugal 🇵🇹  
 
 Computer Engineering graduate (ESTG / Polytechnic of Porto).  
 At **Heliotextil**, I develop **access-control** and **cashless** platforms for large-scale events — working directly with clients and providing on-site support.
 
+I design and build complete systems end to end: requirements, data modelling, architecture, automated testing and CI/CD.  
 This GitHub brings together my university work and personal projects (SaaS, portals, Android apps, AI and machine learning apps).
 
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedropinho19/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedropinho364@gmail.com)
+
+## How I build software
+
+- **Requirements first**: actors, use cases and activity diagrams before writing code
+- **Data modelling**: normalized relational schemas (3NF), with intentional denormalization only where it is justified
+- **Architecture**: modular monoliths in TypeScript monorepos (Turborepo + pnpm), clear module boundaries
+- **Quality**: unit, integration, end-to-end and Playwright tests, with coverage targets enforced in CI
+- **Delivery**: Docker, GitHub Actions and self-hosted deploys (Coolify on a VPS) or Render
+- **Security**: role-based access, row-level security, input validation and secrets kept out of the code
 
 ## What I'm working on
 
@@ -62,7 +72,8 @@ This GitHub brings together my university work and personal projects (SaaS, port
 
 ## Education
 
-- **BSc in Computer Engineering** — ESTG | Polytechnic of Porto (Felgueiras) · 2022–2025 · Final grade 15/20
+- **BSc in Computer Engineering** — ESTG | Polytechnic of Porto (Felgueiras) · 2022–2025 · Final grade 15/20  
+  Software Engineering (requirements, UML, testing), Databases (modelling and normalization), Distributed Systems, Artificial Intelligence, Networks, Operating Systems
 - **Vocational Diploma in IT Systems Management and Programming (TGPSI)** — Agrupamento de Escolas Dr. Serafim Leite · 2019–2022 · Final grade 19/20
 
 ## Languages and Tools
@@ -172,7 +183,6 @@ Organise weekly pickup games with your group: football, futsal, padel, tennis, b
 **[Try the web app](https://convocados-web.onrender.com)** · **[Download for Android](https://github.com/PedroPinho17/convocados/releases/latest/download/convocados.apk)**
 
 ### More projects
-
 
 - [**multistore-ai-assistant**](https://github.com/PedroPinho17/multistore-ai-assistant) — AI assistant for a multi-brand restaurant group: questions in PT/EN/ES/FR → safe SQL on PostgreSQL with row-level security (40/40 on the text-to-SQL benchmark), RAG with pgvector, fine-tuned XLM-R intent classifier (97.8 %), ML sales forecasting, FastAPI + Vue + Docker, 810 tests
 - [**Radar**](https://github.com/PedroPinho17/Radar) — AI job-search assistant: aggregates offers from Portuguese job sites, scores each one 0–100 against your profile and emails the best ones, Next.js + NestJS + Gemini/Groq
